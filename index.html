@@ -5,41 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scarlett D'Alacio</title>
 <meta name="description" content="Massage, yoga, dance, cupping and aromatherapy. Coming soon.">
-<meta name="theme-color" content="#160a14">
+<meta name="theme-color" content="#ffe3ec">
 <meta property="og:title" content="Scarlett D'Alacio">
 <meta property="og:description" content="Massage, yoga, dance, cupping and aromatherapy. Coming soon.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e0344b'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ff9dbd'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Italiana&display=swap">
 <style>
-/* Layout: one sheet of living silk fills the screen; the name runs edge to edge beneath it. The silk takes a new form for each practice. Dark on purpose. */
+/* Layout: one sheet of living silk fills the screen; the name runs edge to edge beneath it. The silk takes a new form for each practice. Light pastels on purpose. */
 :root {
-  color-scheme: dark;
-  --night: #160a14;
-  --blush: #fdeee8;
-  --haze: #c8a7b1;
-  --scarlet: #ff5a6a;
+  color-scheme: light;
+  --petal: #ffe3ec;
+  --berry: #86275a;
+  --mauve: #96597a;
+  --pink: #f0679c;
   --display: "Italiana", "Didot", "Bodoni MT", serif;
   --body: "Figtree", "Avenir Next", "Segoe UI", sans-serif;
   --edge: clamp(20px, 3.4vw, 64px);
 }
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; }
-body { background: radial-gradient(ellipse at 50% 38%, #5b1a33, var(--night) 62%) var(--night); color: var(--blush); font-family: var(--body); overflow: hidden; }
+body { background: radial-gradient(ellipse at 50% 38%, #fffafb, var(--petal) 70%) var(--petal); color: var(--berry); font-family: var(--body); overflow: hidden; }
 canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
 main { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: clamp(16px, 2.4vh, 30px); padding: var(--edge); pointer-events: none; }
-h1 { font: 400 min(13.4vw, 36vh)/.9 var(--display); letter-spacing: -.015em; white-space: nowrap; text-shadow: 0 0 60px rgb(22 10 20 / .55); }
+h1 { font: 400 min(13.4vw, 36vh)/.9 var(--display); letter-spacing: -.015em; white-space: nowrap; }
 h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bezier(.16,1,.3,1) backwards; animation-delay: calc(var(--i) * 45ms); }
 @keyframes rise { from { transform: translateY(.32em); opacity: .15; } }
 .foot { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px 32px; }
 .forms { display: flex; flex-wrap: wrap; gap: 4px clamp(16px, 2.4vw, 40px); margin-left: -2px; }
-.forms button { pointer-events: auto; background: none; border: 0; padding: 8px 2px; cursor: pointer; color: var(--haze); font: 400 clamp(16px, 1.35vw, 23px)/1.2 var(--body); position: relative; transition: color .6s; }
-.forms button::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: 2px; height: 1px; background: var(--scarlet); transform: scaleX(0); transform-origin: left; transition: transform .8s cubic-bezier(.16,1,.3,1); }
-.forms button:hover, .forms button[aria-pressed="true"] { color: var(--blush); }
+.forms button { pointer-events: auto; background: none; border: 0; padding: 8px 2px; cursor: pointer; color: var(--mauve); font: 400 clamp(16px, 1.35vw, 23px)/1.2 var(--body); position: relative; transition: color .6s; }
+.forms button::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: 2px; height: 1px; background: var(--pink); transform: scaleX(0); transform-origin: left; transition: transform .8s cubic-bezier(.16,1,.3,1); }
+.forms button:hover, .forms button[aria-pressed="true"] { color: var(--berry); }
 .forms button[aria-pressed="true"]::after { transform: scaleX(1); }
-.forms button:focus-visible { outline: 2px solid var(--blush); outline-offset: 3px; border-radius: 3px; }
-.soon { font-size: clamp(16px, 1.35vw, 23px); color: var(--blush); }
+.forms button:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; border-radius: 3px; }
+.soon { font-size: clamp(16px, 1.35vw, 23px); color: var(--berry); }
 @media (max-width: 760px), (max-aspect-ratio: 1/1) {
   h1 { font-size: min(21.5vw, 17vh); white-space: normal; }
   h1 span { display: block; }
@@ -166,18 +166,17 @@ h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bez
     vec3 h = normalize(w + normalize(vec3(-.5, .9, .6)));
     float sp = pow(abs(dot(n, h)), 46.), sheen = pow(abs(dot(n, h)), 7.);
     float l = Q.y*64., aw = fwidth(l), thread = mix(.5, .5 + .5*cos(l*6.28318), clamp(1.1 - aw*2., 0., 1.));
-    vec3 c = mix(deep, body, clamp(sheen*.9 + rim*.6, 0., 1.))*(.10 + .26*sheen + .62*rim);
-    c += glow*(sp*.42 + pow(f, 7.)*.50);
-    c *= (.90 + .20*thread)*E*gain;
-    c += (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233)))*43758.5453) - .5)/255.;
-    o = vec4(max(c, 0.), 1.);
+    float dens = clamp((.15 + .16*sheen + .70*rim)*(.94 + .12*thread)*E*gain, 0., .92);
+    float light = clamp((sp*.55 + sheen*.10)*E, 0., 1.);
+    vec3 c = mix(body, deep, smoothstep(.10, .95, f));
+    o = vec4(mix(c*dens, glow, light), mix(dens, 1., light));
   }`;
   const BV = `#version 300 es
   layout(location=0) in vec2 q; out vec2 s; void main(){ s = q*2.-1.; gl_Position = vec4(s, 0., 1.); }`;
   const BF = `#version 300 es
-  precision highp float; in vec2 s; out vec4 o; uniform vec3 deep; uniform float aspect; uniform vec2 lift;
-  void main(){ vec2 d = (s - vec2(0., lift.y))*vec2(min(aspect, 1.6)*.55, .85); float g = exp(-dot(d,d)*1.7);
-    vec3 c = vec3(.055,.024,.050) + deep*g*.30;
+  precision highp float; in vec2 s; out vec4 o; uniform vec3 tint; uniform float aspect; uniform vec2 lift;
+  void main(){ vec2 d = (s - vec2(0., lift.y))*vec2(min(aspect, 1.6)*.55, .85); float g = exp(-dot(d,d)*1.5);
+    vec3 c = mix(mix(vec3(1.,.875,.915), tint, .55), vec3(1.,.982,.985), g);
     c += (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898,78.233)))*43758.5453)-.5)/200.; o = vec4(c, 1.); }`;
 
   function program(v, f) {
@@ -208,13 +207,13 @@ h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bez
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([0,0, 1,0, 0,1, 1,1]), gl.STATIC_DRAW);
   gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
 
-  // deep, body, glow, gain: warm rose, lotus pink and gold, scarlet, amber glass, lavender
+  // edge, body, shine, strength, backdrop: rose, lotus pink, candy pink, peach, lavender
   const looks = [
-    [[.62,.16,.24], [1.,.50,.42], [1.,.82,.70], .95],
-    [[.66,.14,.38], [1.,.52,.62], [1.,.84,.52], .78],
-    [[.72,.04,.12], [1.,.16,.20], [1.,.66,.50], .92],
-    [[.60,.22,.10], [1.,.58,.24], [1.,.88,.62], 1.0],
-    [[.26,.20,.62], [.62,.52,1.], [.78,.95,.92], .90]];
+    [[.95,.45,.56], [1.,.72,.75], [1.,.97,.95], 1.05, [1.,.85,.86]],
+    [[.91,.40,.68], [1.,.70,.85], [1.,.97,.90], .80, [.97,.85,.96]],
+    [[.97,.36,.60], [1.,.62,.77], [1.,.96,.97], 1.1, [1.,.82,.89]],
+    [[.97,.54,.44], [1.,.77,.66], [1.,.98,.92], 1.15, [1.,.89,.82]],
+    [[.60,.47,.90], [.80,.73,1.], [.95,1.,.98], 1.05, [.89,.87,1.]]];
   const blend = (a, b, k) => a.map((x, i) => x + (b[i]-x)*k);
 
   let dpr = Math.min(devicePixelRatio || 1, 2), aspect = 1;
@@ -232,8 +231,8 @@ h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bez
     const deep = blend(a[0], b[0], k), tall = aspect < 1, fit = tall ? Math.min(.46, aspect*.52 + .10) : .50, lift = tall ? .30 : .24;
     gl.viewport(0, 0, canvas.width, canvas.height);
     gl.disable(gl.BLEND); gl.useProgram(back.p); gl.bindVertexArray(quad);
-    gl.uniform3fv(back.u.deep, deep); gl.uniform1f(back.u.aspect, aspect); gl.uniform2f(back.u.lift, 0, lift); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-    gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_COLOR);   // light adds up without burning out
+    gl.uniform3fv(back.u.tint, blend(a[4], b[4], k)); gl.uniform1f(back.u.aspect, aspect); gl.uniform2f(back.u.lift, 0, lift); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);   // sheer layers, deeper pink where they overlap
     const u = silk.u; gl.useProgram(silk.p); gl.bindVertexArray(cloth);
     gl.uniform1f(u.T, now + 3); gl.uniform1f(u.M, m); gl.uniform1i(u.A, from); gl.uniform1i(u.B, to);
     gl.uniform1f(u.aspect, aspect); gl.uniform1f(u.fit, fit); gl.uniform2f(u.lift, 0, lift);
