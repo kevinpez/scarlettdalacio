@@ -3,12 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scarlett D'Alacio</title>
-<meta name="description" content="Massage, yoga, dance, cupping and aromatherapy. Coming soon.">
+<title>Flora Spa Massage by Scarlett D’Alacio | Massage &amp; Cupping</title>
+<link rel="canonical" href="https://scarlettdalacio.com/">
+<meta name="description" content="Flora Spa Massage by Scarlett D’Alacio: massage, cupping and aromatherapy, with yoga and dance. Online booking opens soon.">
 <meta name="theme-color" content="#ffe3ec">
-<meta property="og:title" content="Scarlett D'Alacio">
-<meta property="og:description" content="Massage, yoga, dance, cupping and aromatherapy. Coming soon.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ff9dbd'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scarlettdalacio.com/">
+<meta property="og:title" content="Flora Spa Massage by Scarlett D’Alacio">
+<meta property="og:description" content="Flora Spa Massage by Scarlett D’Alacio: massage, cupping and aromatherapy, with yoga and dance. Online booking opens soon.">
+<meta property="og:image" content="https://scarlettdalacio.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Flora Spa Massage by Scarlett D’Alacio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://scarlettdalacio.com/#site",
+   "name": "Flora Spa Massage by Scarlett D’Alacio",
+   "alternateName": [
+    "Flora Spa Massage",
+    "Scarlett D’Alacio"
+   ],
+   "url": "https://scarlettdalacio.com/",
+   "publisher": {
+    "@id": "https://scarlettdalacio.com/#flora"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://scarlettdalacio.com/#flora",
+   "name": "Flora Spa Massage by Scarlett D’Alacio",
+   "url": "https://scarlettdalacio.com/",
+   "logo": "https://scarlettdalacio.com/icon-512.png",
+   "image": "https://scarlettdalacio.com/og.jpg",
+   "email": "scarlett@scarlettdalacio.com",
+   "founder": {
+    "@type": "Person",
+    "name": "Scarlett D’Alacio"
+   }
+  }
+ ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Italiana&display=swap">
@@ -25,10 +67,10 @@
   --edge: clamp(20px, 3.4vw, 64px);
 }
 * { box-sizing: border-box; margin: 0; }
-html, body { height: 100%; }
-body { background: radial-gradient(ellipse at 50% 38%, #fffafb, var(--petal) 70%) var(--petal); color: var(--berry); font-family: var(--body); overflow: hidden; }
-canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
-main { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: clamp(16px, 2.4vh, 30px); padding: var(--edge); pointer-events: none; }
+html { height: 100%; }
+body { background: radial-gradient(ellipse at 50% 38%, #fffafb, var(--petal) 70%) var(--petal); color: var(--berry); font-family: var(--body); }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; }
+main { position: relative; height: 100vh; height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; gap: clamp(16px, 2.4vh, 30px); padding: var(--edge); pointer-events: none; }
 h1 { font: 400 min(13.4vw, 36vh)/.9 var(--display); letter-spacing: -.015em; white-space: nowrap; }
 h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bezier(.16,1,.3,1) backwards; animation-delay: calc(var(--i) * 45ms); }
 @keyframes rise { from { transform: translateY(.32em); opacity: .15; } }
@@ -39,6 +81,14 @@ h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bez
 .forms button:hover, .forms button[aria-pressed="true"] { color: var(--berry); }
 .forms button[aria-pressed="true"]::after { transform: scaleX(1); }
 .forms button:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; border-radius: 3px; }
+.soon a { pointer-events: auto; color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+.about { position: relative; background: #fff7fa; padding: clamp(48px, 9vh, 110px) var(--edge); }
+.about h2 { font: 400 clamp(34px, 5vw, 72px)/1.05 var(--display); } .about .by { font: 400 clamp(20px, 2.2vw, 30px)/1.3 var(--display); margin-top: 6px; }
+.about .lead { font-size: clamp(18px, 1.5vw, 22px); line-height: 1.6; max-width: 34em; margin-top: 22px; }
+.about dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px clamp(24px, 4vw, 64px); margin: clamp(32px, 5vh, 56px) 0; }
+.about dt { font: 400 28px/1.2 var(--display); } .about dd { margin-top: 8px; font-size: 17px; line-height: 1.55; color: #7d4663; }
+.about .book { display: inline-block; background: #c43f7e; color: #fff; text-decoration: none; font-weight: 500; font-size: 18px; padding: 15px 30px; border-radius: 99px; } .about .book:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+.about small { display: block; margin-top: 40px; font-size: 15px; color: #7d4663; } .about small a { color: inherit; display: inline-block; padding: 6px 0; }
 .soon { font-size: clamp(16px, 1.35vw, 23px); color: var(--berry); }
 @media (max-width: 760px), (max-aspect-ratio: 1/1) {
   h1 { font-size: min(21.5vw, 17vh); white-space: normal; }
@@ -61,9 +111,21 @@ h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bez
       <button type="button" id="cupping">Cupping</button>
       <button type="button" id="aromatherapy">Aromatherapy</button>
     </div>
-    <p class="soon">Coming soon</p>
+    <p class="soon"><a href="#flora">Coming soon</a></p>
   </div>
 </main>
+<section class="about" id="flora" aria-labelledby="flora-name">
+  <h2 id="flora-name">Flora Spa Massage</h2>
+  <p class="by">by Scarlett D’Alacio</p>
+  <p class="lead">Massage, cupping and aromatherapy from Scarlett D’Alacio, whose work also includes yoga and dance. Online booking opens soon.</p>
+  <dl>
+    <div><dt>Massage</dt><dd>Hands-on bodywork.</dd></div>
+    <div><dt>Cupping</dt><dd>Cups placed on the skin that lift with gentle suction.</dd></div>
+    <div><dt>Aromatherapy</dt><dd>Massage with scented plant oils.</dd></div>
+  </dl>
+  <a class="book" href="https://book.scarlettdalacio.com/">Go to online booking</a>
+  <small>Questions? <a href="mailto:scarlett@scarlettdalacio.com">scarlett@scarlettdalacio.com</a></small>
+</section>
 <script>
 (() => {
   // Split the name into letters so they can rise in one after another.
