@@ -83,13 +83,17 @@ h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bez
 .forms button[aria-pressed="true"]::after { transform: scaleX(1); }
 .forms button:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; border-radius: 3px; }
 .soon a { pointer-events: auto; color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
-.about { position: relative; background: #fff7fa url(spray.svg) no-repeat right bottom / 250px; padding: clamp(48px, 9vh, 110px) var(--edge) 270px; }
-@media (min-width: 900px) { .about { background: #fff7fa url(bouquet.svg) no-repeat right max(3vw, 24px) center / auto min(88%, 620px); padding-right: max(44vw, 480px); padding-bottom: clamp(48px, 9vh, 110px); } }
+.about { position: relative; background: url(spray.svg) no-repeat right bottom / 250px, linear-gradient(170deg, #fff8fb, #fdeaf3 55%, #f3e6ff); padding: clamp(48px, 9vh, 110px) var(--edge) 270px; }
+@media (min-width: 900px) { .about { background: url(bouquet.svg) no-repeat right max(3vw, 24px) center / auto min(88%, 620px), linear-gradient(170deg, #fff8fb, #fdeaf3 55%, #f3e6ff); padding-right: max(44vw, 480px); padding-bottom: clamp(48px, 9vh, 110px); } }
 .about h2 { font: 400 clamp(34px, 5vw, 72px)/1.05 var(--display); } .about .by { font: 400 clamp(20px, 2.2vw, 30px)/1.3 var(--display); margin-top: 6px; }
 .about .lead { font-size: clamp(18px, 1.5vw, 22px); line-height: 1.6; max-width: 34em; margin-top: 22px; }
 .about dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px clamp(24px, 4vw, 64px); margin: clamp(32px, 5vh, 56px) 0; }
 .about dt { font: 400 28px/1.2 var(--display); } .about dd { margin-top: 8px; font-size: 17px; line-height: 1.55; color: #7d4663; }
-.about .book { display: inline-block; background: #c43f7e; color: #fff; text-decoration: none; font-weight: 500; font-size: 18px; padding: 15px 30px; border-radius: 99px; } .about .book:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+.about .book { display: inline-block; background: linear-gradient(135deg, #c43f7e, #a23a9a); box-shadow: 0 10px 26px rgb(196 63 126 / .28), inset 0 1px 0 rgb(255 255 255 / .35); color: #fff; text-decoration: none; font-weight: 500; font-size: 18px; padding: 15px 30px; border-radius: 99px; } .about .book:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+.about h2 svg { width: .5em; height: .5em; margin-left: .15em; vertical-align: .5em; }
+.about .for { font: 600 13px/1.5 var(--body); letter-spacing: .12em; text-transform: uppercase; margin-top: 14px; }
+.about dt { display: flex; align-items: center; gap: 12px; } .about dt span { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(145deg, #ffe3ec, #f3e6ff); color: #c43f7e; }
+.about dt svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
 .about small { display: block; margin-top: 40px; font-size: 15px; color: #7d4663; } .about small a { color: inherit; display: inline-block; padding: 6px 0; }
 .soon { font-size: clamp(16px, 1.35vw, 23px); color: var(--berry); }
 @media (max-width: 760px), (max-aspect-ratio: 1/1) {
@@ -117,13 +121,14 @@ h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bez
   </div>
 </main>
 <section class="about" id="flora" aria-labelledby="flora-name">
-  <h2 id="flora-name">Flora Spa Massage</h2>
+  <h2 id="flora-name">Flora Spa Massage<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="sp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0679c"/><stop offset="1" stop-color="#a23a9a"/></linearGradient></defs><path fill="url(#sp)" d="M20 4c1.300 11.200 4.800 14.700 16 16-11.200 1.300-14.700 4.800-16 16-1.300-11.200-4.800-14.700-16-16 11.200-1.300 14.700-4.800 16-16z"/><path fill="url(#sp)" opacity=".75" d="M38 28c.6 4.900 2.100 6.400 7 7-4.900.6-6.400 2.100-7 7-.6-4.900-2.100-6.400-7-7 4.900-.6 6.400-2.100 7-7z"/></svg></h2>
   <p class="by">by Scarlett D’Alacio</p>
+  <p class="for">For dancers, yogis &amp; bodies in motion</p>
   <p class="lead">Opening soon in Aurora, Colorado. We are not taking appointments yet. Here is what is planned.</p>
   <dl>
-    <div><dt>Massage</dt><dd>Hands-on bodywork.</dd></div>
-    <div><dt>Cupping</dt><dd>Cups placed on the skin that lift with gentle suction.</dd></div>
-    <div><dt>Aromatherapy</dt><dd>Massage with scented plant oils.</dd></div>
+    <div><dt><span><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6.400" rx="2.500" ry="3.500" transform="rotate(0 12 12)"/><ellipse cx="12" cy="6.400" rx="2.500" ry="3.500" transform="rotate(72 12 12)"/><ellipse cx="12" cy="6.400" rx="2.500" ry="3.500" transform="rotate(144 12 12)"/><ellipse cx="12" cy="6.400" rx="2.500" ry="3.500" transform="rotate(216 12 12)"/><ellipse cx="12" cy="6.400" rx="2.500" ry="3.500" transform="rotate(288 12 12)"/><circle cx="12" cy="12" r="1.600"/></svg></span>Massage</dt><dd>Hands-on bodywork.</dd></div>
+    <div><dt><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18a3.300 3.300 0 0 1 6.600 0zM8.700 11.500a3.300 3.300 0 0 1 6.600 0zM14.400 18a3.300 3.300 0 0 1 6.600 0zM6.300 14.700v-1.200M12 8.200V7M17.700 14.700v-1.200"/></svg></span>Cupping</dt><dd>Cups placed on the skin that lift with gentle suction.</dd></div>
+    <div><dt><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500c3.100 3.800 5.200 6.800 5.200 9.600a5.200 5.200 0 0 1-10.400 0c0-2.800 2.100-5.800 5.200-9.600z"/><path d="M9.700 13.600a2.400 2.400 0 0 0 2.100 2.400"/></svg></span>Aromatherapy</dt><dd>Massage with scented plant oils.</dd></div>
   </dl>
   <a class="book" href="https://book.scarlettdalacio.com/">Check when booking opens</a>
   <small>Questions? <a href="mailto:scarlett@scarlettdalacio.com">scarlett@scarlettdalacio.com</a></small>
