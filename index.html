@@ -93,11 +93,11 @@ h1 i { display: inline-block; font-style: normal; animation: rise 1.6s cubic-bez
 .about .for { font: 600 13px/1.5 var(--body); letter-spacing: .12em; text-transform: uppercase; margin-top: 14px; }
 .about dt { display: flex; align-items: center; gap: 12px; } .about dt span { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(145deg, #ffe3ec, #f3e6ff); color: #c43f7e; }
 .about dt svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-main::after { content: ""; position: absolute; top: 0; right: 0; width: min(24vw, 250px); aspect-ratio: 711 / 760; background: url(accent.webp) no-repeat center / contain; }
+main::after { content: ""; position: absolute; top: 18px; right: 18px; width: min(12vw, 150px); aspect-ratio: 1; background: url(bloom.webp) no-repeat center / contain; }
 main { overflow: hidden; }
 .about .posy { display: block; width: min(100%, 420px); height: auto; margin: 26px auto 0; }
 @media (min-width: 900px) { .about .posy { display: none; } }
-@media (max-width: 760px) { main::after { width: 132px; } }
+@media (max-width: 760px) { main::after { width: 84px; top: 12px; right: 12px; } }
 .about small { display: block; margin-top: 40px; font-size: 15px; color: #7d4663; } .about small a { color: inherit; display: inline-block; padding: 6px 0; }
 .soon { font-size: clamp(16px, 1.35vw, 23px); color: var(--berry); }
 @media (max-width: 760px), (max-aspect-ratio: 1/1) {
